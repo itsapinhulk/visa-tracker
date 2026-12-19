@@ -44,7 +44,7 @@ jobs:
       - name: Script
         run: |
           mkdir -p ./cache
-          ./update_data.sh --ignore_404 --aggressive --any-source --fallback --ignore-fallback-failure
+          ./update_data.sh --ignore_404 --aggressive --any-source --fallback --ignore-fallback-failure || true
           git status
 
       - name: Create Pull Request
